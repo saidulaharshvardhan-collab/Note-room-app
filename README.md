@@ -68,17 +68,6 @@ flutter run
 
 The objective of Noteroom is to provide students with a straightforward digital solution for organizing and managing their study notes.
 
-## 📸 Screenshots
-
-### Home Screen
-![Home Screen](screenshots/)
-
-### Create Note
-![Create Note](screenshots/create-note.png)
-
-### Edit Note
-![Edit Note](screenshots/edit-note.png)
-
 ## 👨‍💻 Developer
 
 **Harshvardhan**
